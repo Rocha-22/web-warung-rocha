@@ -24,7 +24,7 @@
                 <div class="col-sm-7 text-dark">Rizky Rocha</div>
 
                 <div class="col-sm-5 fw-semibold text-muted">Jam Operasional</div>
-                <div class="col-sm-7 text-dark">Setiap Hari, 07.00 - 21.00 WIB</div>
+                <div class="col-sm-7 text-dark">Setiap Hari, 06.00 - 23.00 WIB</div>
 
                 <div class="col-sm-5 fw-semibold text-muted">WhatsApp Pesanan</div>
                 <div class="col-sm-7 text-dark">0812-3456-7890</div>

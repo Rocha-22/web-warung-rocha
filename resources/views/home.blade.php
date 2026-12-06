@@ -8,7 +8,7 @@
     <div class="row align-items-center g-4">
         <div class="col-md-6">
             <span class="badge bg-success-subtle text-success mb-2 px-3 py-2 rounded-pill">
-                Buka Setiap Hari 07.00 - 21.00
+                Buka Setiap Hari 06.00 - 23.00
             </span>
             <h1 class="display-6 fw-bold text-dark mb-3">
                 Belanja Kebutuhan Pokok Lebih Mudah dan Hemat
