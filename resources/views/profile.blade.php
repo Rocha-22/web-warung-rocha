@@ -27,7 +27,7 @@
                 <div class="col-sm-7 text-dark">Setiap Hari, 06.00 - 23.00 WIB</div>
 
                 <div class="col-sm-5 fw-semibold text-muted">WhatsApp Pesanan</div>
-                <div class="col-sm-7 text-dark">0812-3456-7890</div>
+                <div class="col-sm-7 text-dark">0851-5169-9440</div>
 
                 <div class="col-sm-5 fw-semibold text-muted">Lokasi Warung</div>
                 <div class="col-sm-7 text-dark">Tangerang Selatan, Banten</div>
